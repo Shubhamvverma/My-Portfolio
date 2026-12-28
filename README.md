@@ -1,19 +1,19 @@
-# Personal Portfolio — Shubham Verma
+# Shubham Verma — Portfolio (v3, animation-first)
 
-Responsive portfolio website showcasing my skills, projects and contact details, built with HTML, CSS and JavaScript.
+Clean one-page portfolio with heavy motion: aurora gradient background, mouse-reactive
+particle canvas, staggered hero reveal, 3D-tilt photo card with floating skill chips,
+typing role rotator, magnetic buttons, animated counters, skills marquee, spotlight
+project cards, scroll-drawn timeline, custom cursor glow and scroll progress bar.
+Vanilla HTML/CSS/JS — no build step. Respects `prefers-reduced-motion`.
 
-## About Me
-
-Final-year MCA student at KIET Group of Institutions, Ghaziabad. I build full-stack web applications with React, Node.js, Express and MongoDB, and I also work with Java, Spring Boot and Python. Previously a Salesforce Developer Intern at Algo Cirrus Pvt. Limited.
-
-## Featured Work
-
-- **AutoNova Global** — MERN import-export platform with quote/enquiry flows and an admin dashboard
-- **AI Mirror** — React app using a live webcam feed and a vision API
-- **The Hungry Dead** — 2D platformer game in Python/Pygame
+## Run locally
+```bash
+cd portfolio
+python3 -m http.server 8765
+# open http://localhost:8765
+```
 
 ## Links
-
-- GitHub: https://github.com/Shubhamvverma
-- LeetCode: https://leetcode.com/Shubhamv_verma
-- Email: vermashubham4825@gmail.com
+- AutoNova Global (live): https://autonova-global.vercel.app
+- Brain-Brust (live): https://shubverse.github.io/Brain-Brust/
+- GitHub: https://github.com/Shubhamvverma · LeetCode: https://leetcode.com/Shubhamv_verma

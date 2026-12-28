@@ -17,3 +17,5 @@ python3 -m http.server 8765
 - AutoNova Global (live): https://autonova-global.vercel.app
 - Brain-Brust (live): https://shubverse.github.io/Brain-Brust/
 - GitHub: https://github.com/Shubhamvverma · LeetCode: https://leetcode.com/Shubhamv_verma
+- Portfolio (Vercel): https://shubham-portfolio-sage-delta.vercel.app
+- Portfolio (Lovable): https://shubham-verma-portfolio.lovable.app
